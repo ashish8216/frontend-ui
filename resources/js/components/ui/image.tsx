@@ -14,6 +14,20 @@ export function Image({ className, fallback, src, alt = "", loading = "lazy", ..
     }, [src]);
 
     return (
-        <img src={imageSrc || fallback} alt={alt} loading={loading} className={cn("h-auto max-w-full object-cover", className)} onError={() => { if (fallback) { setImageSrc(fallback); } }} {...props} />
+        <img
+            src={imageSrc || fallback}
+            alt={alt}
+            loading={loading}
+            className={cn(
+                "h-auto max-w-full object-cover",
+                className
+            )}
+            onError={() => {
+                if (fallback) {
+                    setImageSrc(fallback);
+                }
+            }}
+            {...props}
+        />
     );
 }
