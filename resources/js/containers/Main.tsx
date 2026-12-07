@@ -2,7 +2,11 @@ import ScrollToTop from '@/containers/ScrollToTop';
 import Footer from '@/layouts/Footer';
 import Header from '@/layouts/Header';
 
-export default function Main({ children }: { children: React.ReactNode }) {
+type MainProps = {
+    children: React.ReactNode;
+};
+
+export default function Main({ children }: MainProps) {
     return (
         <>
             <Header />

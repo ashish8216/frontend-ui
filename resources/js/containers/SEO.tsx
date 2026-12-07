@@ -1,13 +1,13 @@
 import { Head, usePage } from '@inertiajs/react';
-import type { PageProps, SEOProps } from '@/types/pageProps';
+import type { PageProps, SEOProps } from '@/types/';
 
 export default function SEO({ title, description, image, url, type = 'website' }: SEOProps) {
-    // ✅ Correct typing without 'any'
+    // Correct typing without 'any'
     const { seo } = usePage<PageProps>().props;
 
-    const metaTitle = title ?? seo?.title ?? 'Agriculture Nepal';
-    const metaDescription = description ?? seo?.description ?? 'Find A to Z agriculture products in Nepal.';
-    const metaImage = image ?? seo?.image ?? '/IMG_0887.PNG';
+    const metaTitle = title ?? seo?.title ?? '';
+    const metaDescription = description ?? seo?.description ?? '';
+    const metaImage = image ?? seo?.image ?? '/logo.webp';
     const metaUrl = url ?? seo?.url ?? window.location.href;
     const metaType = type ?? seo?.type ?? 'website';
 

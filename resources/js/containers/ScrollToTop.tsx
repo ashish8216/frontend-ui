@@ -20,10 +20,7 @@ export default function ScrollToTop() {
     }, []);
 
     const scrollToTop = () => {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth',
-        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     };
 
     if (!isVisible) {
@@ -32,11 +29,7 @@ export default function ScrollToTop() {
 
     return (
         <div className="hidden md:block">
-            <button
-                onClick={scrollToTop}
-                aria-label="Scroll to top"
-                className="fixed right-6 bottom-6 z-50 rounded-lg bg-green-700 p-3 text-white shadow-lg transition hover:bg-green-800"
-            >
+            <button onClick={scrollToTop} aria-label="Scroll to top" className="fixed right-6 bottom-6 z-50 rounded-full bg-green-700 p-3 text-white shadow-lg transition hover:bg-green-800">
                 <FontAwesomeIcon icon={faArrowUp} />
             </button>
         </div>
