@@ -1,34 +1,60 @@
-
 import * as React from "react";
 import { cn } from "@/lib/utils";
+import { Div } from "@/components/ui/div";
 
-export function Table({ className, ...props }: React.TableHTMLAttributes<HTMLTableElement>) {
+type TableProps = React.TableHTMLAttributes<HTMLTableElement>;
+type TableHeaderProps = React.HTMLAttributes<HTMLTableSectionElement>;
+type TableBodyProps = React.HTMLAttributes<HTMLTableSectionElement>;
+type TableRowProps = React.HTMLAttributes<HTMLTableRowElement>;
+type TableHeadProps = React.ThHTMLAttributes<HTMLTableCellElement>;
+type TableCellProps = React.TdHTMLAttributes<HTMLTableCellElement>;
+
+export function Table({ className, ...props }: TableProps) {
+    const base = "w-full border-collapse text-sm";
+
     return (
-        <div className="w-full overflow-x-auto">
-            <table
-                className={cn("w-full border-collapse text-sm", className)}
-                {...props}
-            />
-        </div>
+        <Div variant="default" className="overflow-x-auto">
+            <table className={cn(base, className)}{...props} />
+        </Div>
     );
 }
 
-export function TableHeader({ className, ...props }: React.HTMLAttributes<HTMLTableSectionElement>) {
-    return <thead className={cn("bg-gray-50", className)} {...props} />;
+export function TableHeader({ className, ...props }: TableHeaderProps) {
+    const base = "bg-gray-50";
+
+    return (
+        <thead className={cn(base, className)}{...props} />
+    );
 }
 
-export function TableBody({ className, ...props }: React.HTMLAttributes<HTMLTableSectionElement>) {
-    return <tbody className={cn("divide-y divide-gray-200", className)} {...props} />;
+export function TableBody({ className, ...props }: TableBodyProps) {
+    const base = "divide-y divide-gray-200";
+
+    return (
+        <tbody className={cn(base, className)}{...props} />
+    );
 }
 
-export function TableRow({ className, ...props }: React.HTMLAttributes<HTMLTableRowElement>) {
-    return <tr className={cn("hover:bg-gray-50", className)} {...props} />;
+export function TableRow({ className, ...props }: TableRowProps) {
+    const base = "border-b border-gray-200 transition-colors hover:bg-gray-50";
+
+    return (
+        <tr className={cn(base, className)}{...props} />
+    );
 }
 
-export function TableHead({ className, ...props }: React.ThHTMLAttributes<HTMLTableCellElement>) {
-    return <th className={cn("px-4 py-3 text-left font-semibold text-gray-700", className)} {...props} />;
+export function TableHead({ className, ...props }: TableHeadProps) {
+    const base = "px-4 py-3 text-left font-semibold text-gray-700";
+
+    return (
+        <th className={cn(base, className)}{...props} />
+    );
 }
 
-export function TableCell({ className, ...props }: React.TdHTMLAttributes<HTMLTableCellElement>) {
-    return <td className={cn("px-4 py-3 text-gray-600", className)} {...props} />;
+export function TableCell({ className, ...props }: TableCellProps) {
+    const base = "px-4 py-3 text-gray-600";
+
+    return (
+        <td className={cn(base, className)} {...props} />
+    );
 }

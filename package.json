@@ -11,8 +11,10 @@
         "types:check": "tsc --noEmit"
     },
     "dependencies": {
+        "@fortawesome/free-brands-svg-icons": "^7.3.1",
         "@fortawesome/free-solid-svg-icons": "^7.3.1",
         "@fortawesome/react-fontawesome": "^3.5.0",
+        "@heroicons/react": "^2.2.0",
         "@inertiajs/react": "^3.0.0",
         "@inertiajs/vite": "^3.0.0",
         "@tailwindcss/vite": "^4.1.11",
@@ -22,13 +24,14 @@
         "clsx": "^2.1.1",
         "concurrently": "^10.0.3",
         "laravel-vite-plugin": "^3.1",
+        "npm-check-updates": "^23.1.1",
         "react": "^19.2.0",
         "react-dom": "^19.2.0",
         "tailwind-merge": "^3.0.1",
         "tailwindcss": "^4.0.0",
         "typescript": "^5.7.2",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
-        "yuku": "^0.30.0"
+        "yuku": "^0.30.2"
     },
     "devDependencies": {
         "@laravel/vite-plugin-wayfinder": "^0.1.3",
