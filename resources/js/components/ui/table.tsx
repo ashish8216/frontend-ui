@@ -14,7 +14,7 @@ export function Table({ className, ...props }: TableProps) {
 
     return (
         <Div variant="default" className="overflow-x-auto">
-            <table className={cn(base, className)}{...props} />
+            <table className={cn(base, className)} {...props} />
         </Div>
     );
 }
@@ -23,7 +23,7 @@ export function TableHeader({ className, ...props }: TableHeaderProps) {
     const base = "bg-gray-50";
 
     return (
-        <thead className={cn(base, className)}{...props} />
+        <thead className={cn(base, className)} {...props} />
     );
 }
 
@@ -31,7 +31,7 @@ export function TableBody({ className, ...props }: TableBodyProps) {
     const base = "divide-y divide-gray-200";
 
     return (
-        <tbody className={cn(base, className)}{...props} />
+        <tbody className={cn(base, className)} {...props} />
     );
 }
 
@@ -39,7 +39,7 @@ export function TableRow({ className, ...props }: TableRowProps) {
     const base = "border-b border-gray-200 transition-colors hover:bg-gray-50";
 
     return (
-        <tr className={cn(base, className)}{...props} />
+        <tr className={cn(base, className)} {...props} />
     );
 }
 
@@ -47,7 +47,7 @@ export function TableHead({ className, ...props }: TableHeadProps) {
     const base = "px-4 py-3 text-left font-semibold text-gray-700";
 
     return (
-        <th className={cn(base, className)}{...props} />
+        <th className={cn(base, className)} {...props} />
     );
 }
 
